@@ -31,6 +31,34 @@ namespace Labs.Prototype
         {
             if (GUILayout.Button("Clone and customize"))
                 CreateClone();
+            if (GUILayout.Button("Compare artifact clones"))
+                CompareArtifacts();
+        }
+
+        private void CompareArtifacts()
+        {
+            Artifact[] originals =
+            {
+                new Artifact("Sword", new[] { "Slash" }),
+                new Artifact("Shield", new[] { "Block" }),
+                new Artifact("Potion", new[] { "Heal" })
+            };
+            foreach (Artifact original in originals)
+            {
+                Artifact clone = original.Clone();
+                clone.Name += " copy";
+                clone.Effects.Add("Rare");
+                Record($"{original.Name}: {original.Effects.Count} effect; {clone.Name}: {clone.Effects.Count}");
+            }
+
+            ArtifactPrototype prototype = ScriptableObject.CreateInstance<ArtifactPrototype>();
+            prototype.ArtifactName = "Sword";
+            prototype.Power = 20;
+            ArtifactPrototype copy = Instantiate(prototype);
+            copy.Power += 5;
+            Record($"{prototype.ArtifactName}: ScriptableObject power {prototype.Power}; copy {copy.Power}");
+            Destroy(copy);
+            Destroy(prototype);
         }
 
         private void CreateClone()
@@ -54,4 +82,3 @@ namespace Labs.Prototype
         }
     }
 }
-

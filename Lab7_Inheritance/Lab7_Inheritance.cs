@@ -11,6 +11,8 @@ foreach (Character member in party)
     member.Action();
 }
 
+VehiclesPractice.Run();
+
 class Character(string name, int health)
 {
     protected string Name { get; } = name;
@@ -48,4 +50,3 @@ sealed class Healer(string name, int health, int healingPower) : Character(name,
     public void Heal() => Console.WriteLine($"{Name} heals an ally for {healingPower} HP.");
     public override void Action() => Heal();
 }
-

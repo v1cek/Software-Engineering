@@ -1,6 +1,11 @@
+Не удалось добавить "C:\Users\vicek\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{d98e6d1e-22f0-412b-a7c7-952bfff762c2}\Temp\.dotnet\tools" в переменную среды PATH. Добавьте этот каталог в PATH, чтобы использовать средства, установленные с помощью команды dotnet tool install.
 Before update: Olena, grade 88
 Name: Olena, Age: 18, Grade: 92
 Name: Ihor, Age: 19, Grade: 91
 Name: Mariia, Age: 18, Grade: 95
 Rectangle area: 12
 Rectangle area: 12,5
+Independent exercises:
+Skoda (2018): 82465 km
+Місто — Валер’ян Підмогильний, 1928
+Тигролови — Іван Багряний, 1944

@@ -9,3 +9,6 @@ Mana: 70
 Yana casts a spell.
 Oksana: 82 HP
 Oksana heals an ally for 25 HP.
+Independent exercises:
+Skoda: engine running (110 hp)
+Trek: pedaling (9 gears)

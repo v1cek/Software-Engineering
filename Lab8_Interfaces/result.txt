@@ -1,3 +1,4 @@
+Не удалось добавить "C:\Users\vicek\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{346086e6-f9cf-42b1-a654-ca042003a594}\Temp\.dotnet\tools" в переменную среды PATH. Добавьте этот каталог в PATH, чтобы использовать средства, установленные с помощью команды dotnet tool install.
 Player lost 15 HP. Remaining: 85.
 Enemy took 15 damage!
 Boss took 15 damage. Boss enraged!
@@ -7,3 +8,10 @@ Weapon: Bow
 Shoot arrow!
 Character steps forward.
 Character attacks.
+Independent exercises:
+Door opened.
+Chest unlocked.
+Talk prompt: Merchant
+Merchant: Welcome to the market.
+Circle area: 12,57
+Rectangle area: 15,00

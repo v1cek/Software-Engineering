@@ -13,6 +13,8 @@ foreach (Student student in students)
 foreach (Rectangle rectangle in new[] { new Rectangle(3, 4), new Rectangle(5, 2.5) })
     Console.WriteLine($"Rectangle area: {rectangle.CalculateArea()}");
 
+ClassesPractice.Run();
+
 sealed class Student
 {
     private string name;
@@ -37,4 +39,3 @@ sealed class Rectangle(double width, double height)
 {
     public double CalculateArea() => width * height;
 }
-

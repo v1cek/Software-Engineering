@@ -15,6 +15,8 @@ IAttackable attacker = character;
 mover.Move();
 attacker.Attack();
 
+InterfacesPractice.Run();
+
 interface IDamageable
 {
     void TakeDamage(int amount);
@@ -72,4 +74,3 @@ sealed class Character : IMovable, IAttackable
     public void Move() => Console.WriteLine("Character steps forward.");
     public void Attack() => Console.WriteLine("Character attacks.");
 }
-

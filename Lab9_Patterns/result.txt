@@ -5,3 +5,7 @@ Log: Potion
 Direct calls require changing the pickup when a recipient is added:
 HUD: picked up Key
 Log: Key
+Independent exercises:
+Music volume: 65%
+HUD achievement: First pickup
+Log achievement: First pickup

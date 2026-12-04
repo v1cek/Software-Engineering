@@ -15,3 +15,4 @@ events.Publish("Potion");
 Console.WriteLine("Direct calls require changing the pickup when a recipient is added:");
 new DirectPickup(hud, log).Collect();
 
+PatternsPractice.Run();
