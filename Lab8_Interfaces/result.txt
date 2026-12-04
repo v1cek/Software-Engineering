@@ -1,0 +1,9 @@
+Player lost 15 HP. Remaining: 85.
+Enemy took 15 damage!
+Boss took 15 damage. Boss enraged!
+Weapon: Sword
+Swing sword!
+Weapon: Bow
+Shoot arrow!
+Character steps forward.
+Character attacks.

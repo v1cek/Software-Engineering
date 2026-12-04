@@ -1,0 +1,21 @@
+Hello, World!
+Hello, Olena!
+Hello, Maksym!
+6 × 7 = 42
+Points after ref: 17
+Square via out: 81
+Sum of even elements: 14
+Min: 4; max: 9; average: 7,00
+17 is prime: True; 21 is prime: False
+Largest element: 11
+Vowels in "Привіт, Україно!": 6
+7 × 1 = 7
+7 × 2 = 14
+7 × 3 = 21
+7 × 4 = 28
+7 × 5 = 35
+7 × 6 = 42
+7 × 7 = 49
+7 × 8 = 56
+7 × 9 = 63
+7 × 10 = 70

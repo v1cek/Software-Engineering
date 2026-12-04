@@ -1,0 +1,11 @@
+Bohdan attacks with strength 22.
+Yana casts a spell.
+Actions through Character references:
+Bohdan: 100 HP
+Strength: 22
+Bohdan attacks with strength 22.
+Yana: 65 HP
+Mana: 70
+Yana casts a spell.
+Oksana: 82 HP
+Oksana heals an ally for 25 HP.

@@ -1,0 +1,24 @@
+Не удалось добавить "C:\Users\vicek\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{f0ae1807-7489-47f7-83b2-9732a047140c}\Temp\.dotnet\tools" в переменную среды PATH. Добавьте этот каталог в PATH, чтобы использовать средства, установленные с помощью команды dotnet tool install.
+Score 15: above 10
+Score 10: 10 or below
+Score 7: 10 or below
+Medium
+for: 1 2 3 4 5 
+while: 5 4 3 2 1 
+Sum of even numbers from 1 to 50: 650
+Enter a whole number (0 to exit): Please enter a whole number.
+Enter a whole number (0 to exit): Entered: 4
+Enter a whole number (0 to exit): Done
+Enter a positive whole number N: 8 is even.
+Sum from 1 to 8: 36
+Enter a month number: Winter
+5 x 1 = 5
+5 x 2 = 10
+5 x 3 = 15
+5 x 4 = 20
+5 x 5 = 25
+5 x 6 = 30
+5 x 7 = 35
+5 x 8 = 40
+5 x 9 = 45
+5 x 10 = 50

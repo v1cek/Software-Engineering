@@ -1,0 +1,6 @@
+Before update: Olena, grade 88
+Name: Olena, Age: 18, Grade: 92
+Name: Ihor, Age: 19, Grade: 91
+Name: Mariia, Age: 18, Grade: 95
+Rectangle area: 12
+Rectangle area: 12,5

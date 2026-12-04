@@ -1,0 +1,7 @@
+HUD: picked up Coin
+Log: Coin
+Score read through another caller: 15
+Log: Potion
+Direct calls require changing the pickup when a recipient is added:
+HUD: picked up Key
+Log: Key

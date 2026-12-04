@@ -1,0 +1,19 @@
+Не удалось добавить "C:\Users\vicek\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{d4ae9277-6c09-42ea-b39b-263be44f5a7f}\Temp\.dotnet\tools" в переменную среды PATH. Добавьте этот каталог в PATH, чтобы использовать средства, установленные с помощью команды dotnet tool install.
+numbers[0] = 8
+numbers[1] = 14
+numbers[2] = 3
+numbers[3] = 21
+numbers[4] = 9
+Sum: 55; average: 11,0; max: 21
+Hello, Olena
+Hello, Maksym
+Hello, Ira
+Prices before removal (4): 8, 12, 20, 35
+Prices after removing 12: 8, 20, 35
+Value found: 20
+Prices above 10: 20, 35
+Before sorting: 67, 14, 13, 52, 17, 26, 72, 51, 18, 76
+After sorting: 13, 14, 17, 18, 26, 51, 52, 67, 72, 76
+Minimum: 3; sum of even elements: 22
+Combined: 8, 20, 35, 13, 14, 17, 18, 26, 51, 52, 67, 72, 76
+Grade 1/5 (0–100): Grade 2/5 (0–100): Grade 3/5 (0–100): Grade 4/5 (0–100): Grade 5/5 (0–100): Average: 89,0; grade: Excellent
